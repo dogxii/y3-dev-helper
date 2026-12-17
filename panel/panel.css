@@ -1,0 +1,74 @@
+.kv {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 6px 12px;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.kv > span:nth-child(odd) {
+  color: var(--color-text-muted, #8a8f98);
+  font-size: var(--text-sm, 12px);
+}
+
+.kv > span:nth-child(even) {
+  overflow-wrap: anywhere;
+}
+
+.path {
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Consolas, monospace);
+  font-size: 12px;
+}
+
+.hint {
+  margin: 8px 0 0;
+  color: var(--color-text-muted, #8a8f98);
+  font-size: var(--text-sm, 12px);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.sources {
+  margin-bottom: 8px;
+}
+
+.execRow {
+  margin-top: 12px;
+}
+
+.execRow omg-input {
+  flex: 1;
+}
+
+.results {
+  margin-top: 12px;
+}
+
+.resultRow {
+  cursor: pointer;
+}
+
+.resultRow .value {
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Consolas, monospace);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.detail {
+  margin: 12px 0 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--color-surface-raised, rgba(127, 127, 127, 0.08));
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Consolas, monospace);
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.emptyRow {
+  color: var(--color-text-muted, #8a8f98);
+  font-size: var(--text-sm, 12px);
+}
